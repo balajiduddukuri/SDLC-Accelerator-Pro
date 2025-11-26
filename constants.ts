@@ -9,6 +9,39 @@ export const PROJECT_PRESETS = [
   { id: 'custom', name: 'Custom', methodology: 50, complexity: 3 },
 ];
 
+export const TRENDING_IDEAS: Record<string, Array<{ title: string, description: string }>> = {
+  'Mobile App': [
+    { title: 'AI Fitness Coach', description: 'A personal trainer app that uses AI to generate custom workout plans and tracks form via camera.' },
+    { title: 'Local Food Rescue', description: 'Connects restaurants with excess food to local shelters and users to reduce waste.' },
+    { title: 'AR Interior Design', description: 'Visualize furniture and decor in your space using Augmented Reality before buying.' }
+  ],
+  'Enterprise': [
+    { title: 'Knowledge Graph Portal', description: 'Internal tool that aggregates company documentation and uses AI to answer employee queries.' },
+    { title: 'Auto-Onboarding System', description: 'Streamlined HR workflow for new hires, automating access provisioning and training modules.' },
+    { title: 'Compliance Dashboard', description: 'Real-time monitoring of regulatory compliance across all business units and software assets.' }
+  ],
+  'Infrastructure': [
+    { title: 'Multi-Cloud Cost Optimizer', description: 'Analyzes usage across AWS/Azure/GCP and automatically recommends cost-saving instances.' },
+    { title: 'Serverless Event Bus', description: 'Centralized event backbone for microservices communication with replay capabilities.' },
+    { title: 'Edge Computing Grid', description: 'Framework for deploying low-latency compute workloads to edge nodes close to users.' }
+  ],
+  'E-Commerce': [
+    { title: 'Social Shopping Reel', description: 'TikTok-style video feed where users can instantly purchase products featured in clips.' },
+    { title: 'Sustainable Marketplace', description: 'Platform exclusively for eco-friendly products with transparent supply chain tracking.' },
+    { title: 'Virtual Fitting Room', description: 'AI-powered tool allowing users to upload a photo and try on clothes virtually.' }
+  ],
+  'Fintech': [
+    { title: 'Micro-Investment Bot', description: 'Automatically rounds up purchases and invests the spare change into diversified ETFs.' },
+    { title: 'Decentralized Identity Wallet', description: 'Blockchain-based identity verification for secure and passwordless banking access.' },
+    { title: 'Freelancer Tax Suite', description: 'Automated tax calculation, saving, and filing tool specifically for gig economy workers.' }
+  ],
+  'Custom': [
+    { title: 'Smart Home Hub', description: 'Centralized dashboard to control IoT devices from different manufacturers in one interface.' },
+    { title: 'Telehealth Platform', description: 'Secure video consultation app with integrated prescription management and insurance claims.' },
+    { title: 'Supply Chain Blockchain', description: 'Transparent tracking of goods from origin to destination using distributed ledger technology.' }
+  ]
+};
+
 export const STATIC_PHASE_DATA: Record<PhaseId, PhaseData> = {
   requirements: {
     title: "Requirements",
