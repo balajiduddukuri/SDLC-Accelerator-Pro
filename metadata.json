@@ -1,0 +1,5 @@
+{
+  "name": "SDLC Accelerator Pro",
+  "description": "An advanced Software Development Life Cycle accelerator that generates phase-specific prompts, checklists, and templates using Gemini AI, with configurable methodology and complexity settings.",
+  "requestFramePermissions": []
+}
