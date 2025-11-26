@@ -219,7 +219,8 @@ export default function App() {
         checklist: aiData.checklist,
         metrics: aiData.metrics,
         template: aiData.template,
-        codeSnippets: aiData.codeSnippets || []
+        codeSnippets: aiData.codeSnippets || [],
+        quickPrompts: staticData.quickPrompts // Preserve static quick prompts even with AI content
       };
     }
     return staticData;
@@ -563,6 +564,29 @@ export default function App() {
                                     </div>
                                 )}
                             </div>
+
+                            {/* Quick Templates Section */}
+                            {currentContent.quickPrompts && currentContent.quickPrompts.length > 0 && (
+                                <div className="mt-8 border-t border-gray-200 pt-6">
+                                    <h3 className="text-xs font-bold text-gray-500 uppercase tracking-wider mb-4 flex items-center gap-2">
+                                        <span>⚡</span> Quick Templates
+                                    </h3>
+                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                        {currentContent.quickPrompts.map((qp, idx) => (
+                                            <div 
+                                                key={idx}
+                                                onClick={() => handleCopy(qp)}
+                                                className="p-3 bg-indigo-50/50 border border-indigo-100 rounded-lg text-sm text-indigo-900 cursor-pointer hover:bg-indigo-50 hover:border-indigo-200 transition-all duration-200 flex justify-between items-center group shadow-sm hover:shadow"
+                                            >
+                                                <span className="truncate mr-2 font-medium">{qp}</span>
+                                                <span className="text-indigo-300 group-hover:text-indigo-500 transition-colors">
+                                                    <CopyIcon />
+                                                </span>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            )}
                         </div>
                     )}
 

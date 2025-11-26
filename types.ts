@@ -34,6 +34,7 @@ export interface PhaseData {
   examples: string;
   metrics: MetricItem[];
   codeSnippets: CodeSnippet[];
+  quickPrompts: string[];
 }
 
 export interface AppConfig {

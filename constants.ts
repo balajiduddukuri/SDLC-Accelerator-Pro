@@ -116,6 +116,12 @@ export const STATIC_PHASE_DATA: Record<PhaseId, PhaseData> = {
   }
 }`
       }
+    ],
+    quickPrompts: [
+        "Generate 5 negative test cases for the login feature.",
+        "List key regulatory compliance requirements for a fintech app.",
+        "Draft a user persona for a 'Power User' of this system.",
+        "Write acceptance criteria for the 'Forgot Password' flow."
     ]
   },
   design: {
@@ -190,6 +196,12 @@ export const STATIC_PHASE_DATA: Record<PhaseId, PhaseData> = {
     }
     User "1" --> "*" Session : has`
       }
+    ],
+    quickPrompts: [
+        "Explain the trade-offs between SQL and NoSQL for this feature.",
+        "Generate a color palette for a healthcare dashboard.",
+        "Create a checklist for mobile responsiveness.",
+        "Draft an API definition for the 'Search' endpoint."
     ]
   },
   development: {
@@ -263,6 +275,12 @@ async def read_item(item_id: int):
         raise HTTPException(status_code=404, detail="Item not found")
     return {"item_id": item_id, "name": "Sample Item"}`
       }
+    ],
+    quickPrompts: [
+        "Refactor this function to improve time complexity.",
+        "Generate a README.md structure for the repository.",
+        "Write a Git commit message template for the team.",
+        "Create a script to seed the database with test data."
     ]
   },
   testing: {
@@ -329,6 +347,12 @@ driver.get("http://www.example.com")
 assert "Example Domain" in driver.title
 driver.quit()`
       }
+    ],
+    quickPrompts: [
+        "List 5 critical security test scenarios.",
+        "Generate a bug report template.",
+        "Write a load testing script scenario.",
+        "Draft an email to stakeholders summarizing test results."
     ]
   },
   deployment: {
@@ -404,6 +428,12 @@ COPY . .
 CMD ["node", "server.js"]
 EXPOSE 8080`
       }
+    ],
+    quickPrompts: [
+        "Create a rollback procedure checklist.",
+        "Draft release notes for version 1.0.0.",
+        "List key metrics to monitor immediately after launch.",
+        "Write a communication plan for downtime."
     ]
   },
   maintenance: {
@@ -473,6 +503,12 @@ fi`
 FROM pg_stat_activity 
 GROUP BY state;`
       }
+    ],
+    quickPrompts: [
+        "Draft an incident post-mortem template.",
+        "Create a checklist for weekly system health checks.",
+        "Write a response template for a critical bug report.",
+        "List 3 strategies for reducing technical debt."
     ]
   }
 };
